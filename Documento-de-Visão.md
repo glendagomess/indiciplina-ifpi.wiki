@@ -18,5 +18,8 @@ Esse projeto tem o objetivo de marcar as advertências dos alunos de forma em qu
 requisitos | descriçao
 notificar ou| 
 # 6. Restrições
+| | |
+|---|---|
+|testando barra|
 
 ## 6.1 Restrições de Design
