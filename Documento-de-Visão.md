@@ -1,5 +1,5 @@
 # 1. Escopo do Projeto
-Deliniar as caracteristicasn do projeto. Descrever do que se trata deixando claro o contexto abordado.q
+Esse projeto tem o objetivo de marcar as advertências dos alunos de forma em que o 
 
 # 2. Instrução do Problema
 ## 2.1 Instrução do Problema
@@ -15,6 +15,8 @@ Deliniar as caracteristicasn do projeto. Descrever do que se trata deixando clar
 
 # 5. Recursos do Produto(Funcionalidades)
 
+requisitos | descriçao
+notificar ou| 
 # 6. Restrições
 
 ## 6.1 Restrições de Design
