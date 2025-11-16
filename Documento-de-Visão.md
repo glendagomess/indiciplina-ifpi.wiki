@@ -59,13 +59,13 @@ Essas melhorias permitirão que professores registrem advertências no momento d
 3. Todas as ações (registro, validação, notificações) devem respeitar os perfis e permissões já definidos no SUAP.  
 4. O design deve ser simples para não aumentar a curva de aprendizado de professores e coordenadores.  
 
-# 6.2 Restrições de Segurança
+## 6.2 Restrições de Segurança
 1. Apenas usuários autenticados no SUAP podem acessar ou registrar advertências.  
 2. Professores só podem registrar advertências; modificação e validação continuam restritas ao coordenador.  
 3. Pais e responsáveis só podem visualizar advertências referentes aos seus filhos.  
 4. A comunicação de dados (incluindo notificações) deve ser criptografada.  
 
-# 6.3 Restrições de Metodologia (Processos e Ferramentas)
+## 6.3 Restrições de Metodologia (Processos e Ferramentas)
 1. As melhorias propostas devem utilizar apenas processos e ferramentas já compatíveis com o SUAP.
 2. A solução deve seguir as metodologias já usadas pelo IFPI, como o fluxo atual de registro e validação de advertências.
 3. Qualquer automatização deve respeitar as permissões já existentes no sistema (professor registra, coordenador valida).
