@@ -65,14 +65,6 @@ Essas melhorias permitirão que professores registrem advertências no momento d
 3. Pais e responsáveis só podem visualizar advertências referentes aos seus filhos.  
 4. A comunicação de dados (incluindo notificações) deve ser criptografada.  
 
-## 6.3 Restrições de Metodologia (Processos e Ferramentas)
-
-- As melhorias propostas devem utilizar apenas processos e ferramentas já compatíveis com o SUAP.
-- A solução deve seguir as metodologias já usadas pelo IFPI, como o fluxo atual de registro e validação de advertências.
-- Qualquer automatização deve respeitar as permissões já existentes no sistema (professor registra, coordenador valida).
-- Só podem ser sugeridas tecnologias que o SUAP suporte, como notificações internas, API própria ou módulos adicionais.
-- O desenvolvimento de novas funções deve manter padrão semelhante ao código e estrutura existentes no SUAP.
-
 # 6.3 Restrições de Metodologia (Processos e Ferramentas)
 1. As melhorias propostas devem utilizar apenas processos e ferramentas já compatíveis com o SUAP.
 2. A solução deve seguir as metodologias já usadas pelo IFPI, como o fluxo atual de registro e validação de advertências.
