@@ -51,21 +51,23 @@ Essas melhorias permitirão que professores registrem advertências no momento d
 | **Notificação automática aos responsáveis** | Após a validação, o SUAP envia automaticamente um aviso por e-mail aos pais ou responsáveis. |
 | **Aviso de risco de suspensão** | O sistema alerta pais e coordenadores quando o aluno está próximo de atingir o limite de advertências que leva à suspensão. |
 | **Geração automática de ata de reunião** | O SUAP gera automaticamente um documento padrão com o histórico de advertências e datas, facilitando reuniões com pais. |
-
-# 6. Restrições
-## 6.1 Restrições de Design
+# 6. Caso de Uso
+## 6.1 Diagrama de Caso de Uso
+## 6.2 Fluxo de Caso de Uso
+# 7. Restrições
+## 7.1 Restrições de Design
 1. As funcionalidades devem ser integradas ao ambiente já existente do SUAP, sem alterar sua estrutura principal.  
 2. A interface deve seguir o padrão visual e de navegação do SUAP, mantendo consistência com o sistema atual.  
 3. Todas as ações (registro, validação, notificações) devem respeitar os perfis e permissões já definidos no SUAP.  
 4. O design deve ser simples para não aumentar a curva de aprendizado de professores e coordenadores.  
 
-## 6.2 Restrições de Segurança
+## 7.2 Restrições de Segurança
 1. Apenas usuários autenticados no SUAP podem acessar ou registrar advertências.  
 2. Professores só podem registrar advertências; modificação e validação continuam restritas ao coordenador.  
 3. Pais e responsáveis só podem visualizar advertências referentes aos seus filhos.  
 4. A comunicação de dados (incluindo notificações) deve ser criptografada.  
 
-## 6.3 Restrições de Metodologia (Processos e Ferramentas)
+## 7.3 Restrições de Metodologia (Processos e Ferramentas)
 1. As melhorias propostas devem utilizar apenas processos e ferramentas já compatíveis com o SUAP.
 2. A solução deve seguir as metodologias já usadas pelo IFPI, como o fluxo atual de registro e validação de advertências.
 3. Qualquer automatização deve respeitar as permissões já existentes no sistema (professor registra, coordenador valida).
