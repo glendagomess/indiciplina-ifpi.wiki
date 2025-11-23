@@ -52,7 +52,7 @@ Essas melhorias permitirão que professores registrem advertências no momento d
 | **Aviso de risco de suspensão** | O sistema alerta pais e coordenadores quando o aluno está próximo de atingir o limite de advertências que leva à suspensão. |
 | **Geração automática de ata de reunião** | O SUAP gera automaticamente um documento padrão com o histórico de advertências e datas, facilitando reuniões com pais. |
 # 6. Caso de Uso
-## 6.1 Diagrama de Caso de Uso
+## 6.1 Diagrama de Caso de Uso!
 ## 6.2 Fluxo de Caso de Uso
 # 7. Restrições
 ## 7.1 Restrições de Design
