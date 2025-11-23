@@ -54,7 +54,18 @@ Essas melhorias permitirão que professores registrem advertências no momento d
 # 6. Caso de Uso
 ## 6.1 Diagrama de Caso de Uso
 https://github.com/glendagomess/indiciplina-ifpi/blob/5f1893a42ba15792efc06ed186589f0075025f92/Captura%20de%20tela%202025-11-23%20174926.png
+
 ## 6.2 Fluxo de Caso de Uso
+Fluxo Principal
+
+1. O professor acessa o sistema.
+2. Seleciona “Registrar Ocorrência”.
+3. Preenche as informações: aluno, tipo de indisciplina, descrição.
+4. Envia o registro.
+5. O sistema salva a ocorrência.
+6. O sistema envia automaticamente notificação aos pais.
+7. O sistema verifica o histórico do aluno. Se o número de ocorrências ultrapassa o limite, o sistema: envia aviso de “risco de suspensão” ao coordenador.
+
 # 7. Restrições
 ## 7.1 Restrições de Design
 1. As funcionalidades devem ser integradas ao ambiente já existente do SUAP, sem alterar sua estrutura principal.  
