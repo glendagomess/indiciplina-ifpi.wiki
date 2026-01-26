@@ -26,12 +26,83 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 | Sistema | Responsável por validar advertências e salvar relatórios. | — |
 
 # 4. Dicionário de Dados
-Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descrição e regras de negócio.
+### Classe: Pessoa
 
-|Classe|Atributo|Tipo|Descrição|Regras/Restrições|
-|------|--------|----|---------|-----------------|
-|Pessoa|nome|String(100)|Nome completo da pessoa.|Obrigatório|
-||email|String(100)|Email para login e notificações.|Obrigatório,Único|
-||||||
-|Aluno|matricula|String(50)|Matrícula única do aluno.|Chave primária|
-||||||
+| Atributo | Tipo | Descrição | Regras/Restrições |
+|--------|----|---------|-----------------|
+| nome | String(100) | Nome completo da pessoa. | Obrigatório |
+| email | String(100) | Email para contato e notificações. | Obrigatório, Único |
+| numero | Integer | Número de telefone da pessoa. | Obrigatório |
+
+---
+
+### Classe: Aluno
+
+| Atributo | Tipo | Descrição | Regras/Restrições |
+|--------|----|---------|-----------------|
+| matricula | String(50) | Matrícula do aluno no sistema. | Obrigatório, Único |
+
+---
+
+### Classe: Servidor
+
+| Atributo | Tipo | Descrição | Regras/Restrições |
+|--------|----|---------|-----------------|
+| matriculaServidor | String(50) | Identificação única do servidor. | Obrigatório, Único |
+| cargo | Cargo | Cargo ocupado pelo servidor. | Obrigatório |
+
+---
+
+### Classe: Cargo
+
+| Atributo | Tipo | Descrição | Regras/Restrições |
+|--------|----|---------|-----------------|
+| nome | String(50) | Nome do cargo do servidor. | Obrigatório |
+
+---
+
+### Classe: Advertencia
+
+| Atributo | Tipo | Descrição | Regras/Restrições |
+|--------|----|---------|-----------------|
+| data | Date | Data de registro da advertência. | Obrigatório |
+| tipo | tipoPenalidade | Tipo de penalidade associada. | Obrigatório |
+| descricao | String(255) | Descrição da advertência. | Obrigatório |
+
+---
+
+### Classe: Penalidade
+
+| Atributo | Tipo | Descrição | Regras/Restrições |
+|--------|----|---------|-----------------|
+| descricao | String(255) | Descrição da penalidade aplicada. | Obrigatório |
+| data | Date | Data da aplicação da penalidade. | Obrigatório |
+| tipo | tipoPenalidade | Tipo da penalidade. | Obrigatório |
+
+---
+
+### Classe: Historico
+
+| Atributo | Tipo | Descrição | Regras/Restrições |
+|--------|----|---------|-----------------|
+| advertencias | List\<Advertencia> | Lista de advertências do aluno. | Múltiplos registros |
+
+---
+
+### Classe: Curso
+
+| Atributo | Tipo | Descrição | Regras/Restrições |
+|--------|----|---------|-----------------|
+| nome | String(100) | Nome do curso. | Obrigatório |
+| coordenador | String(100) | Nome do coordenador do curso. | Obrigatório |
+
+---
+
+### Classe: Relatorio
+
+| Atributo | Tipo | Descrição | Regras/Restrições |
+|--------|----|---------|-----------------|
+| idAluno | Integer | Identificador do aluno relacionado. | Obrigatório |
+| tipoAdvertencia | String(50) | Tipo da advertência registrada. | Obrigatório |
+| descricao | String(255) | Descrição detalhada da advertência. | Obrigatório |
+| data | Date | Data do registro. | Obrigatório |
