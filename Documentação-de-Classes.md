@@ -3,7 +3,9 @@ O modelo de classes foi projetado para representar as principais entidades e seu
 
 # 2. Diagrama de Classes
 O diagrama abaixo oferece uma representação visual do modelo.
-![Cópia de diagrama drawio](https://github.com/user-attachments/assets/88725010-4aef-417d-80f4-a8fcbbf16e5e)
+
+<img width="738" height="706" alt="Captura de tela 2026-02-12 000907" src="https://github.com/user-attachments/assets/26fc99f5-9707-4a48-8ef3-540aa7787704" />
+
 
 
 # 3. Catálogo de Classes
@@ -36,6 +38,15 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 
 ---
 
+### Classe: Responsavel
+
+| Atributo | Tipo | Descrição | Regras/Restrições |
+|--------|----|---------|-----------------|
+| id | Integer  | Identificador do responsavel | Obrigatório |
+| nome | String(100) | Nome do responsavel. | Obrigatório |
+| numero | Integer | Número de telefone da pessoa. | Obrigatório |
+
+---
 ### Classe: Aluno
 
 | Atributo | Tipo | Descrição | Regras/Restrições |
