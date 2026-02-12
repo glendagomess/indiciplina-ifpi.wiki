@@ -15,7 +15,7 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 |------|---------|--------------------|
 | Pessoa | Superclasse que representa qualquer pessoa que interage com o sistema. | nome, email, numero |
 | Aluno | Representa o aluno que pode receber advertências e consultar seu histórico. | matricula |
-| Responsavel | Representa o responsável legal pelo aluno, que recebe notificações e consulta advertências. | — |
+| Responsavel | Representa o responsável legal pelo aluno, que recebe notificações e consulta advertências. | id, nome, telefone |
 | Servidor | Representa o servidor responsável por registrar advertências e penalidades. | matriculaServidor, cargo |
 | Cargo | Define o cargo do servidor.| nome |
 | Coordenação | Responsável por avisar os responsáveis sobre advertências. | — |
