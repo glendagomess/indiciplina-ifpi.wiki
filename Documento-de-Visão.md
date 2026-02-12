@@ -53,7 +53,8 @@ Essas melhorias permitirão que professores registrem advertências no momento d
 | **Geração automática de ata de reunião** | O SUAP gera automaticamente um documento padrão com o histórico de advertências e datas, facilitando reuniões com pais. |
 # 6. Caso de Uso
 ## 6.1 Diagrama de Caso de Uso
-https://github.com/glendagomess/indiciplina-ifpi/blob/5f1893a42ba15792efc06ed186589f0075025f92/Captura%20de%20tela%202025-11-23%20174926.png
+<img width="661" height="705" alt="Captura de tela 2026-02-12 130107" src="https://github.com/user-attachments/assets/95bb41a4-c8a2-4be2-b971-1fd20590e4a0" />
+
 
 ## 6.2 Fluxo de Caso de Uso
 Fluxo Principal
